@@ -38,6 +38,7 @@ libuv.so  libwslay.a      libwslay.so.0  python2.7
 ## 5.OpenSSL installation
 This step may not require:
 ```bash
+cd
 apt-get remove --purge openssl libssl-dev
 ```
 Required steps:
