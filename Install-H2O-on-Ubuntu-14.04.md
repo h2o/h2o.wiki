@@ -17,7 +17,7 @@ git clone https://github.com/tatsuhiro-t/wslay.git
 git clone https://github.com/h2o/h2o.git
 ```
 
-## Install wslay
+## 4.Install wslay
 ```bash
 cd wslay/
 autoreconf -i
@@ -35,7 +35,7 @@ libuv.a   libuv.so.1      libwslay.la    libwslay.so.0.0.1  python3.4
 libuv.la  libuv.so.1.0.0  libwslay.so    pkgconfig
 libuv.so  libwslay.a      libwslay.so.0  python2.7
 ```
-## OpenSSL installation
+## 5.OpenSSL installation
 This step may not require:
 ```bash
 apt-get remove --purge openssl libssl-dev
@@ -82,7 +82,7 @@ export LD_LIBRARY_PATH=/usr/local/ssl/lib/
 cd
 ```
 
-## H2O installation
+## 6.H2O installation
 
 Create a FindOpenSSL.cmake file:
 ```bash
@@ -101,9 +101,10 @@ make
 make install
 ```
 
-## Run H2O
+## 7.Run H2O
 ```bash
 /usr/local/h2o/bin/h2o -c examples/h2o/h2o.conf
 ```
 
-
+### Thanks
+A big thanks to the users [arno481](https://github.com/arno481) and [johngrafis](https://github.com/johngrafis) for providing the openssl.ld and FindOpenSSL.cmake files and helping with compiling.
