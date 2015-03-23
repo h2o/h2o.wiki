@@ -2,8 +2,9 @@ This short step by step tutorial should help a new users to install the H2O serv
 
 ## 1.Update the system
 
-``apt-get update && apt-get upgrade -y && apt-get dist-upgrade -y && apt-get autoremove --purge -y && apt-get autoclean -y
-``
+```bash
+apt-get update && apt-get upgrade -y && apt-get dist-upgrade -y && apt-get autoremove --purge -y && apt-get autoclean -y
+```
 
 ## 2.Install required components from repository
 ``apt-get install locate git cmake build-essential checkinstall autoconf pkg-config libtool python-sphinx wget libcunit1-dev nettle-dev libyaml-dev libuv-dev -y``
