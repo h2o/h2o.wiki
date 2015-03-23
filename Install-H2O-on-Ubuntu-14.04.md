@@ -1,4 +1,4 @@
-This short step by step tutorial should help a new users to install the H2O server on there Ubuntu 14.04 LTS system.
+This short step by step tutorial should help a new users to install the H2O server on Ubuntu 14.04 LTS system. A fresh install of the Ubuntu 14.04 is strongly recommended.
 
 ## 1.Update the system
 
@@ -28,7 +28,7 @@ make
 make install
 ```
 
-Check if all libraries are available:
+The available libraries should look like this:
 ```bash
 ls /usr/local/lib/
 libuv.a   libuv.so.1      libwslay.la    libwslay.so.0.0.1  python3.4
