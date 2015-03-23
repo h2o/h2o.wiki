@@ -107,4 +107,4 @@ make install
 ```
 
 ### Thanks
-A big thanks to the users [arno481](https://github.com/arno481) and [johngrafis](https://github.com/johngrafis) for providing the openssl.ld and FindOpenSSL.cmake files and helping with compiling.
+A big thanks to the users [arno481](https://github.com/arno481) and [johngrafis](https://github.com/johngrafis) for providing the openssl.ld and FindOpenSSL.cmake files.
