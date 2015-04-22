@@ -1,3 +1,5 @@
+__The information is obsolete; please refer to [h2o.github.io/install.html](http://h2o.github.io/install.html) for installing H2O version 1.2.0 or above.__
+
 This short step by step tutorial should help a new users to install the H2O server on Ubuntu 14.04 LTS system. A fresh install of the Ubuntu 14.04 is strongly recommended.
 
 ## 1.Update the system
