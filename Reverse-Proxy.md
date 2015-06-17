@@ -8,6 +8,8 @@ hosts:
         proxy.reverse.url: https://127.0.0.1:8080/
         # proxy.preserve-host: ON     # to not rewrite the incoming host:port
         # proxy.timeout.keepalive: 0  # to explicitly disable persistent connections to the application server
+      "/assets":                      # serve asset files directly
+        file.dir: /path/to/asset-files
 
 access-log: /path/to/the/access-log
 error-log: /path/to/the/error-log
