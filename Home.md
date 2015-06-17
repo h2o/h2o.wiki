@@ -6,6 +6,7 @@ This Wiki intends to provide supplementary and user-contributed information in a
 
 * [[Listening to both HTTP and HTTPS]]
 * [[Redirect HTTP to HTTPS]]
+* [[Asset files under separate directory tree]]
 * [[FastCGI (Wordpress)]]
 * [[FastCGI external server (e.g. php-fpm)]]
 * [[Reverse Proxy]]
