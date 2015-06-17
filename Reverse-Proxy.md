@@ -1,0 +1,16 @@
+```
+hosts:
+  "www.example.com":
+    listen:
+      port: 80
+    paths:
+      "/":
+        proxy.reverse.url: https://127.0.0.1:8080/
+        # proxy.preserve-host: ON     # to not rewrite the incoming host:port
+        # proxy.timeout.keepalive: 0  # to explicitly disable persistent connections to the application server
+
+access-log: /path/to/the/access-log
+error-log: /path/to/the/error-log
+pid-file: /path/to/the/pid-file
+http2-reprioritize-blocking-assets: 1   # performance tuning option
+```
