@@ -4,4 +4,4 @@ This Wiki intends to provide supplementary and user-contributed information in a
 
 ## Configuration Examples
 
-[[Listening to both HTTP and HTTPS]]
+* [[Listening to both HTTP and HTTPS]]
