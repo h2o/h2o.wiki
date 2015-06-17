@@ -5,7 +5,7 @@ hosts:
       port: 80
     paths:
       "/":
-        proxy.reverse.url: http://127.0.0.1:8080/
+        file.dir: /path/to/doc-root
       "/assets":
         file.dir: /path/to/asset-files
 
