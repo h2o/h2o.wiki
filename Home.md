@@ -6,5 +6,6 @@ This Wiki intends to provide supplementary and user-contributed information in a
 
 * [[Listening to both HTTP and HTTPS]]
 * [[Redirect HTTP to HTTPS]]
-* [[FastCGI (Wordpress)]]
+* [[FastCGI (using php-cgi; Wordpress)]]
+* [[FastCGI external server (e.g. php-fpm)]]
 * [[Access logging using rotatelogs]]
