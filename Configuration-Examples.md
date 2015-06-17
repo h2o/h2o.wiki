@@ -1,0 +1,1 @@
+This page lists various configuration examples of the H2O HTTP server, in hope that it would ease people using the server.
