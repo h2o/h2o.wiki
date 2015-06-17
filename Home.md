@@ -1,3 +1,7 @@
 The documentation of the H2O HTTP server can be found at [h2o.examp1e.net](https://h2o.examp1e.net).
 
 This Wiki intends to provide supplementary and user-contributed information in addition to the documentation, such as configuration examples.
+
+## Configuration Examples
+
+[[Listening to both HTTP and HTTPS]]
