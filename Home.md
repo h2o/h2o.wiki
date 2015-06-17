@@ -7,4 +7,4 @@ This Wiki intends to provide supplementary and user-contributed information in a
 * [[Listening to both HTTP and HTTPS]]
 * [[Redirect HTTP to HTTPS]]
 * [[FastCGI (Wordpress)]]
-* [[access logging using rotatelogs]]
+* [[Access logging using rotatelogs]]
