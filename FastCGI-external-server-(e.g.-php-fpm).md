@@ -8,7 +8,7 @@ hosts:
         file.dir: /path/to/doc-root   # serve static files if found
 
 file.custom-handler:                  # connect to external FastCGI server listening to /tmp/fcgi.sock
-  extensions: .php
+  extension: .php
   fastcgi.connect: /tmp/fcgi.sock
 
 access-log: /path/to/the/access-log
