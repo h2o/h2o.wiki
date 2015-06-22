@@ -9,7 +9,9 @@ hosts:
 
 file.custom-handler:                  # connect to external FastCGI server listening to /tmp/fcgi.sock
   extension: .php
-  fastcgi.connect: /tmp/fcgi.sock
+  fastcgi.connect:
+    port: /tmp/fcgi.sock
+    type: unix
 
 access-log: /path/to/the/access-log
 error-log: /path/to/the/error-log
