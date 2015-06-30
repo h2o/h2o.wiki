@@ -11,3 +11,7 @@ This Wiki intends to provide supplementary and user-contributed information in a
 * [[FastCGI external server (e.g. php-fpm)]]
 * [[Reverse Proxy]]
 * [[Access logging using rotatelogs]]
+
+## Build Instructions on Minor Platforms
+
+* [[OpenIndiana]]
