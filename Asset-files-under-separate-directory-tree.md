@@ -12,5 +12,5 @@ hosts:
 access-log: /path/to/the/access-log
 error-log: /path/to/the/error-log
 pid-file: /path/to/the/pid-file
-http2-reprioritize-blocking-assets: 1   # performance tuning option
+http2-reprioritize-blocking-assets: ON   # performance tuning option
 ```
