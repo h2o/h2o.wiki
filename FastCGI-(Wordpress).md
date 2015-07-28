@@ -12,7 +12,7 @@ hosts:
           status: 307
 
 file.custom-handler:                  # handle PHP scripts using php-cgi (FastCGI mode)
-  extensions: .php
+  extension: .php
   fastcgi.spawn: "PHP_FCGI_CHILDREN=10 exec /usr/bin/php-cgi"
 
 access-log: /path/to/the/access-log
