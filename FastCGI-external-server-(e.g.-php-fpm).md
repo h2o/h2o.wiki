@@ -1,4 +1,4 @@
-```
+```yaml
 hosts:
   "www.example.com":
     listen:
