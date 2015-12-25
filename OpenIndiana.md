@@ -12,7 +12,7 @@
 
 ## Building H2O
 
-```
+```sh
 CC='gcc -m64' PKG_CONFIG_PATH=/openssl/install/path/lib/pkgconfig cmake -DCMAKE_INSTALL_PREFIX=/h2o/install/path -DWITH_BUNDLED_SSL=OFF ../..
 make h2o
 sudo make install
