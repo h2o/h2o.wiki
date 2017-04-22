@@ -16,3 +16,7 @@ This Wiki intends to provide supplementary and user-contributed information in a
 ## Build Instructions on Minor Platforms
 
 * [[OpenIndiana]]
+
+## libh2o
+
+* [[Projects and Examples using libh2o]]
