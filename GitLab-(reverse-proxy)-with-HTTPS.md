@@ -1,5 +1,5 @@
-**Add to _hosts_ section**
-```
+```yaml
+hosts:
 "git.example.com:80":
   listen:
     port: 80
