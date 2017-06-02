@@ -2,6 +2,10 @@ The documentation of the H2O HTTP server can be found at [h2o.examp1e.net](https
 
 This Wiki intends to provide supplementary and user-contributed information in addition to the documentation, such as configuration examples.
 
+## Build Instructions on Minor Platforms
+
+* [[OpenIndiana]]
+
 ## Configuration Examples
 
 * [[Listening to both HTTP and HTTPS]]
@@ -13,14 +17,10 @@ This Wiki intends to provide supplementary and user-contributed information in a
 * [[Access logging using rotatelogs]]
 * [[GitLab (reverse proxy) |GitLab (reverse proxy) with HTTPS]]
 
-## Build Instructions on Minor Platforms
+## Development documentation
 
-* [[OpenIndiana]]
+* [[Importing third party code]]
 
 ## libh2o
 
 * [[Projects and Examples using libh2o]]
-
-## Development documentation
-
-* [[Importing third party code]]
