@@ -30,7 +30,9 @@ myapi.rb:
                     [201,
                      {
                     #   "content-type" => "application/json",
-                       "x-fallthru-set-LOG" => jsn.to_json, "x-fallthru-set-HEADERS" => headers.to_json, "x-fallthru-set-RACKVARS" => rack_vars.to_json
+                       "x-fallthru-set-LOG" => jsn.to_json, 
+                       "x-fallthru-set-HEADERS" => headers.to_json, 
+                       "x-fallthru-set-RACKVARS" => rack_vars.to_json
                      },
                      []
                     ]
