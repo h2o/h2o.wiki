@@ -1,5 +1,5 @@
 Below sample shows a work around to be able to log all headers through sending them from mruby. 
-You can use the 399 status code if you want to only add the headers in mruby.
+You can [use the 399 status code](https://h2o.examp1e.net/configure/mruby.html#delegating-request) if you want to only add the headers in mruby and delegate the request.
 
 h2o.conf: 
 
