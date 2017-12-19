@@ -5,7 +5,7 @@ hosts:
       port: 80
     paths:
       "/":
-        redirect: https://www.example.com/
+        redirect: localhost:443
   "www.example.com:443":
     listen:
       port: 443
