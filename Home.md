@@ -20,7 +20,7 @@ This Wiki intends to provide supplementary and user-contributed information in a
 ## Development documentation
 
 * [[Importing third party code]]
-
+* [[Editing and compiling Documentation]]
 ## libh2o
 
 * [[Projects and Examples using libh2o]]
