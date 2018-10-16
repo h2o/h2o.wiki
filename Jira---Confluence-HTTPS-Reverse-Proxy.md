@@ -37,6 +37,10 @@ hosts:
       ssl:
         certificate-file: /etc/letsencrypt/live/WEBSERVER/fullchain.pem
         key-file: /etc/letsencrypt/live/WEBSERVER/privkey.pem
+        minimum-version: TLSv1.2
+        maximum-version: TLSv1.2
+        dh-file: /etc/ssl/dhparam.pem
+        cipher-suite: ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305-SHA256:ECDHE-RSA-CHACHA20-POLY1305-SHA256:ECDHE-RSA-AES128-SHA:ECDHE-RSA-AES256-SHA:RSA-AES128-GCM-SHA256:RSA-AES256-GCM-SHA384:RSA-AES128-SHA:RSA-AES256-SHA:RSA-3DES-EDE-SHA
     paths:
       "/jira":
         proxy.reverse.url: http://192.0.2.5:8080/jira
