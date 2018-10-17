@@ -14,16 +14,6 @@ http1-request-timeout: 300
 proxy.timeout.io: 300000
 proxy.preserve-host: ON
 
-# TLS/SSL Session Cache (comment section-out, if not required for your use)
-ssl-session-resumption:
-    mode: all
-    cache-store: memcached
-    ticket-store: memcached
-    cache-memcached-num-threads: 8
-    memcached:
-        host: MEMCACHEDBHOST
-        port: 11211
-
 hosts:
   "WEBSERVER:80":
     listen:
@@ -38,9 +28,8 @@ hosts:
         certificate-file: /etc/letsencrypt/live/WEBSERVER/fullchain.pem
         key-file: /etc/letsencrypt/live/WEBSERVER/privkey.pem
         minimum-version: TLSv1.2
-        maximum-version: TLSv1.2
         dh-file: /etc/ssl/dhparam.pem
-        cipher-suite: ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305-SHA256:ECDHE-RSA-CHACHA20-POLY1305-SHA256:ECDHE-RSA-AES128-SHA:ECDHE-RSA-AES256-SHA:RSA-AES128-GCM-SHA256:RSA-AES256-GCM-SHA384:RSA-AES128-SHA:RSA-AES256-SHA:RSA-3DES-EDE-SHA
+        cipher-suite: TLS13-AES-256-GCM-SHA384:TLS13-AES-128-GCM-SHA256:TLS13-CHACHA20-POLY1305-SHA256:ECDHE-ECDSA-CHACHA20-POLY1305-SHA256:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-ECDSA-AES256-SHA384:ECDHE-ECDSA-AES128-SHA256:ECDHE-RSA-CHACHA20-POLY1305:DHE-RSA-AES256-GCM-SHA384:DHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES256-SHA256:DHE-RSA-AES128-SHA256:ECDHE-RSA-AES256-SHA384:ECDHE-RSA-AES128-SHA256:ECDHE-RSA-AES256-SHA:ECDHE-RSA-AES128-SHA:DHE-RSA-AES256-CCM8:DHE-RSA-AES256-CCM
     paths:
       "/jira":
         proxy.reverse.url: http://192.0.2.5:8080/jira
