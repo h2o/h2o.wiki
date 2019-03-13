@@ -5,7 +5,7 @@ This Wiki intends to provide supplementary and user-contributed information in a
 ## Development Documentation
 
 * [[Coding Style]]
-* [[Importing third party code]]
+* [[Importing Third-party Code]]
 * [[Editing Documentation]]
 
 ## libh2o
