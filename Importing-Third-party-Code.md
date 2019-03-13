@@ -8,4 +8,4 @@ The example below dumps the entire repository of [picohttpparser](https://github
 
 ## Adding mruby gems
 
-For adding mruby modules their directory name should start with mruby-. All modules that match Dir.glob("../mruby-*/mrbgem.rake") then get automatically linked.
+For adding mruby modules their directory name should start with mruby-. All modules that match `Dir.glob("../mruby-*/mrbgem.rake")` get automatically linked.
