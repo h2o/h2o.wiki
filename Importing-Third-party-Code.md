@@ -5,3 +5,7 @@ The example below dumps the entire repository of [picohttpparser](https://github
 ```
 % misc/dump-github-repository.pl https://github.com/h2o/picohttpparser commit-hash deps/picohttpparser
 ```
+
+## Adding mruby gems
+
+For adding mruby modules their directory name should start with mruby-. All modules that match Dir.glob("../mruby-*/mrbgem.rake") then get automatically linked.
