@@ -6,7 +6,7 @@ This Wiki intends to provide supplementary and user-contributed information in a
 
 * [[Coding Style]]
 * [[Importing third party code]]
-* [[Editing and compiling Documentation]]
+* [[Editing Documentation]]
 
 ## libh2o
 
