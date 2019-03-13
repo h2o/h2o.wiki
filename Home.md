@@ -6,7 +6,7 @@ This Wiki intends to provide supplementary and user-contributed information in a
 
 * [[Coding Style]]
 * [[Running Tests, Fuzzers]]
-* [[Importing Third-party Code]]
+* [[Importing Third-party Code]] (or mruby gems)
 * [[Editing Documentation]]
 
 ## libh2o
