@@ -43,9 +43,11 @@ struct st_on_client_hello_ptls_t {
 
 ### Functions
 
-As with structs, publicly visible functions are prefixed with `h2o_`,
-such as `h2o_process_request`, whereas private functions don't use one:
-`get_ocsp_response`.
+As with structs, publicly visible functions are prefixed with `h2o_`, such as `h2o_process_request`, whereas private functions don't use one: `get_ocsp_response`.
+
+### Typedefs
+
+Public types (i.e. the types defined in the header files exposed to applications) should be typedef-ed (see the example above). Private types (i.e. the types being used internally, most oftenly defined within the source file) need not be.
 
 ### Goto labels
 
