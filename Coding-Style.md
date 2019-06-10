@@ -92,7 +92,7 @@ Zero (false) and one (true) should be used throughout the code when dealing with
 
 ### If
 
-Condition of a if or a while expression must be boolean (i.e. same as Java).
+Condition of a if or a while statement must be boolean (i.e. same as Java).
 
 ```c
 /* ok */
