@@ -19,7 +19,7 @@ set softtabstop=4
 set expandtab
 ```
 
-A simple `if` clause is required to be accompanied by a block.
+A simple `if` clause is not required to be accompanied by a block.
 
 ```c
 /* this is ok */
