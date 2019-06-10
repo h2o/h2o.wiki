@@ -81,6 +81,36 @@ void fn(const char *err)
 }
 ```
 
+## Types
+
+### Boolean
+
+`int` is used to represent a boolean value.
+When declaring a boolean field within a struct or a union, a 1-bit bitfield of any unsigned type (e.g., `uint16_t b : 1;`) can be used.
+
+Zero (false) and one (true) should be used throughout the code when dealing with boolean values.
+
+### If
+
+Condition of a if or a while expression must be boolean (i.e. same as Java).
+
+```c
+/* ok */
+if (bool_val) {
+    ...
+}
+
+/* ok */
+if (ptr != NULL) {
+    ...
+}
+
+/* not ok */
+if (ptr) {
+    ...
+}
+```
+
 ## Context passing and subclassing
 
 ### Subclassing
