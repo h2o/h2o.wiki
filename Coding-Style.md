@@ -19,6 +19,21 @@ set softtabstop=4
 set expandtab
 ```
 
+A simple `if` clause is required to be accompanied by a block.
+
+```c
+/* this is ok */
+if (...)
+   return 0;
+
+/* but if-else should use blocks */
+if (...) {
+    return 0;
+} else {
+    return 1;
+}
+```
+
 ## Naming
 
 ### Structs
