@@ -1,5 +1,3 @@
-# Enabling private repositories with cgit and Gitolite
-
 It is possible to integrate *h2o*, *cgit* and *Gitolite* in a way to
 setup a fully-fledged<sup>1</sup> Git repository hosting service on your
 own server.
