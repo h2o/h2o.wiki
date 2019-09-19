@@ -111,6 +111,24 @@ if (ptr) {
 }
 ```
 
+## Conditional compilation
+
+The preprocessor definitions set by H2O should always accompany a value, so that it can be tested using `#if` rather than `#ifdef`.
+
+```c
+/* ok */
+#define H2O_USE_FOO 1
+#if H2O_USE_FOO
+  ...
+#endif
+
+/* not ok */
+#define H2O_USE_FOO
+#ifdef H2O_USE_FOO
+  ...
+#endif
+```
+
 ## Context passing and subclassing
 
 ### Subclassing
