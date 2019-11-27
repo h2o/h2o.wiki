@@ -14,7 +14,7 @@ make -f misc/docker-ci/check.mk pull all
 
 ## Running the tests manually
 
-Both tests can be run with `make check`. Some tests require to be run as root, and can be run with `make check-as-root`. You might need dependencies such as curl or nghttp2, or some perl modules. You can refer to the `misc/docker-ci/Dockerfile` file for an example of how to install the dependencies.
+Both tests can be run with `make check`. Some tests require to be run with root privilege through `sudo`. You might need dependencies such as curl or nghttp2, or some perl modules. You can refer to the `misc/docker-ci/Dockerfile` file for an example of how to install the dependencies.
 
 Single tests can be run manually by running `perl t/<test>.t`, in which case, you might have to set the environment variable `H2O_ROOT` to the root of the H2O repository since some tests rely on it, and also `BINARY_DIR` to the binary directory if you are building them off-the-source.
 
