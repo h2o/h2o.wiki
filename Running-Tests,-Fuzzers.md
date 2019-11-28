@@ -9,7 +9,7 @@ Integration tests are found under the `t/` directory, and are any file ending wi
 The easiest way of running the tests is to use the  pre-built Docker image. The following command pulls the image from Docker Hub, and runs the tests using the h2o source repository in the current directory.
 
 ```
-make -f misc/docker-ci/check.mk pull all
+make -f misc/docker-ci/check.mk pull ALL
 ```
 
 ## Running the tests manually
