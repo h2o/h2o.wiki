@@ -1,6 +1,8 @@
 ## The C flavor
 
-H2O is built on a multitude of platforms: \*BSD, Mac OS, Solaris and Linux. It uses a dialect of C close to c89 and c99 intended to compile on most gcc functions, and we avoid GNU extensions.
+H2O is built on a multitude of platforms: \*BSD, Mac OS, Solaris and Linux.
+
+The header files are written to be compatible with C90 and C++03. The source files use a limited set of C99 that are known to work across multiple platforms; see [PR #2188](https://github.com/h2o/h2o/pull/2188). GNU extensions are avoided.
 
 PRs are automatically built in [Travis](https://travis-ci.com/h2o/h2o), and a test suite is run over the code. When possible, please add test coverage to the code that you're submitting.
 
