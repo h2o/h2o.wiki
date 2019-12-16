@@ -16,7 +16,7 @@ This Wiki intends to provide supplementary and user-contributed information in a
 ## Platform-specific Issues
 
 * Building on [[OpenIndiana]]
-* Running DTrace on [[macOS]]
+* Using DTrace on [[macOS]]
 
 ## Configuration Examples
 
