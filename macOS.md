@@ -1,4 +1,4 @@
-** Using DTrace
+## Using DTrace
 
 Recent macOS versions ship with [System Integrity Protection](https://support.apple.com/en-us/HT204899) enabled, that by defaults prevents tracing of binaries being built by the user, e.g., h2o.
 
