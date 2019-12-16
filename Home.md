@@ -13,9 +13,10 @@ This Wiki intends to provide supplementary and user-contributed information in a
 
 * [[Projects and Examples using libh2o]]
 
-## Build Instructions on Minor Platforms
+## Platform-specific Issues
 
-* [[OpenIndiana]]
+* Building on [[OpenIndiana]]
+* Running DTrace on [[macOS]]
 
 ## Configuration Examples
 
