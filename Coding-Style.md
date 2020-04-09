@@ -36,6 +36,10 @@ if (...) {
 }
 ```
 
+### Order of Include Files
+
+The order of include files should follow that defined in https://www.freebsd.org/cgi/man.cgi?query=style&sektion=9. Blank lines between the groups of header files are not needed.
+
 ## Naming
 
 ### Structs
