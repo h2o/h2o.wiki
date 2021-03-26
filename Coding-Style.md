@@ -6,6 +6,8 @@ The header files are written to be compatible with C90 and C++03. The source fil
 
 PRs are automatically built in [Travis](https://travis-ci.com/h2o/h2o), and a test suite is run over the code. When possible, please add test coverage to the code that you're submitting.
 
+While h2o itself as well as quicly cannot be used on Windows, there are users using picotls on Windows. That imposes us additional restrictions specifically for picotls; as an example, compound literals must have at least one argument (see https://github.com/h2o/picotls/pull/349).
+
 ## Formatting
 
 H2O uses [`clang-format`](https://clang.llvm.org/docs/ClangFormat.html) in order to maintain a uniform coding style on the code base, running the tool before submitting might make the review process smoother. The formatting command can be invoked over all the repository by the following command: `make -f misc/regen.mk clang-format-all`.
